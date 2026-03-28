@@ -32,17 +32,3 @@ No installation needed. Just double-click and run on any Windows PC.
 |-----|--------|
 | `F11` | Fullscreen |
 | `ESC` | Windowed mode |
-
-## Run from source
-
-```bash
-pip install plyer
-py -3.12 main.py
-```
-
-## Build .exe
-
-```bash
-pip install pyinstaller
-py -3.12 -m PyInstaller --onefile --noconsole --name "ProtocolX" --hidden-import plyer.platforms.win.notification main.py
-```
