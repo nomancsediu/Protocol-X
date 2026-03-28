@@ -4,7 +4,7 @@
 
 ## Download
 
-👉 **[Download ProtocolX.exe](https://github.com/nomancsediu/Protocol-X/releases/latest)**
+  **[Download ProtocolX.exe](https://github.com/nomancsediu/Protocol-X/releases/latest)**
 
 No installation needed. Just double-click and run on any Windows PC.
 
@@ -12,11 +12,11 @@ No installation needed. Just double-click and run on any Windows PC.
 
 ## What it does
 
-- ⏱️ Focused session timer with circular progress ring
-- 📋 Fully customizable tasks — add, edit, delete
-- ⚙️ Set your own focus days and session durations
-- 🔔 Windows notification + sound on session complete
-- 💾 All data saved locally — no internet, no account
+- Focused session timer with circular progress ring
+- Fully customizable tasks — add, edit, delete
+- Set your own focus days and session durations
+- Windows notification + sound on session complete
+- All data saved locally — no internet, no account
 
 ## How to use
 
