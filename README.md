@@ -1,22 +1,24 @@
+<div align="center">
+
 # Protocol X
 
 > A self-discipline execution engine. No excuses. Just reps.
 
-## Download
+[![Download](https://img.shields.io/badge/Download-ProtocolX.exe-brightgreen?style=for-the-badge&logo=windows)](https://github.com/nomancsediu/Protocol-X/releases/latest)
 
-  **[Download ProtocolX.exe](https://github.com/nomancsediu/Protocol-X/releases/latest)**
-
-No installation needed. Just double-click and run on any Windows PC.
+</div>
 
 ---
 
 ## What it does
 
-- Focused session timer with circular progress ring
-- Fully customizable tasks — add, edit, delete
-- Set your own focus days and session durations
-- Windows notification + sound on session complete
-- All data saved locally — no internet, no account
+- ⏱️ Focused session timer with circular progress ring
+- 📋 Fully customizable tasks — add, edit, delete
+- ⚙️ Set your own focus days and session durations
+- 🔔 Windows notification + sound on session complete
+- 💾 All data saved locally — no internet, no account
+
+---
 
 ## How to use
 
@@ -26,9 +28,17 @@ No installation needed. Just double-click and run on any Windows PC.
 4. Focus until the timer ends
 5. Repeat
 
+---
+
 ## Keyboard shortcuts
 
 | Key | Action |
 |-----|--------|
 | `F11` | Fullscreen |
 | `ESC` | Windowed mode |
+
+<div align="center">
+
+© 2026 — Abdullah Al Noman
+
+</div>
